@@ -1,0 +1,9 @@
+[project]
+name = "spoken-french"
+version = "0.1.0"
+description = "french pronunciation tutor for me, speaks and shows french pronunciation in english"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ollama>=0.6.2",
+]
